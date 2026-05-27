@@ -1,0 +1,58 @@
+{
+  "app": {
+    "name": "猫猫在哪",
+    "slogan": "帮助每一只流浪猫找到家"
+  },
+  "nav": {
+    "discovery": "发现",
+    "map": "地图",
+    "publish": "发布",
+    "chat": "私信",
+    "profile": "我的"
+  },
+  "discovery": {
+    "title": "附近发现",
+    "filter": {
+      "all": "全部",
+      "healthy": "健康",
+      "needsAttention": "需关注",
+      "injured": "受伤"
+    },
+    "loadMore": "上拉加载更多",
+    "noMoreData": "已经到底啦"
+  },
+  "cat": {
+    "status": {
+      "healthy": "健康",
+      "needsAttention": "需关注",
+      "injured": "受伤",
+      "adopted": "已领养"
+    },
+    "likes": "赞",
+    "follows": "关注"
+  },
+  "profile": {
+    "title": "我的",
+    "posts": "发布",
+    "follows": "关注",
+    "editBg": "编辑背景",
+    "editAvatar": "编辑头像",
+    "editNickname": "编辑昵称"
+  },
+  "userProfile": {
+    "title": "用户信息",
+    "posts": "发布",
+    "follows": "关注",
+    "sendMessage": "私信"
+  },
+  "common": {
+    "confirm": "确认",
+    "cancel": "取消",
+    "save": "保存",
+    "delete": "删除",
+    "edit": "编辑",
+    "loading": "加载中...",
+    "noData": "暂无数据",
+    "error": "加载失败"
+  }
+}

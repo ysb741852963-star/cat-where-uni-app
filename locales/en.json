@@ -1,0 +1,58 @@
+{
+  "app": {
+    "name": "Cat Where",
+    "slogan": "Help every stray cat find a home"
+  },
+  "nav": {
+    "discovery": "Discovery",
+    "map": "Map",
+    "publish": "Publish",
+    "chat": "Messages",
+    "profile": "Profile"
+  },
+  "discovery": {
+    "title": "Nearby",
+    "filter": {
+      "all": "All",
+      "healthy": "Healthy",
+      "needsAttention": "Needs Attention",
+      "injured": "Injured"
+    },
+    "loadMore": "Pull to load more",
+    "noMoreData": "No more data"
+  },
+  "cat": {
+    "status": {
+      "healthy": "Healthy",
+      "needsAttention": "Needs Attention",
+      "injured": "Injured",
+      "adopted": "Adopted"
+    },
+    "likes": "Likes",
+    "follows": "Follows"
+  },
+  "profile": {
+    "title": "My Profile",
+    "posts": "Posts",
+    "follows": "Following",
+    "editBg": "Edit Cover",
+    "editAvatar": "Edit Avatar",
+    "editNickname": "Edit Nickname"
+  },
+  "userProfile": {
+    "title": "User Profile",
+    "posts": "Posts",
+    "follows": "Following",
+    "sendMessage": "Message"
+  },
+  "common": {
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "loading": "Loading...",
+    "noData": "No data",
+    "error": "Failed to load"
+  }
+}

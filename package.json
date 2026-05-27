@@ -1,0 +1,10 @@
+{
+  "name": "cat-where-uni-app",
+  "version": "1.0.0",
+  "dependencies": {
+    "pinia": "2.0.33"
+  },
+  "devDependencies": {
+    "sass": "^1.77.0"
+  }
+}
